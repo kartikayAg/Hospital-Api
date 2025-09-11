@@ -52,7 +52,7 @@ Hospital API/
 1. Clone the repository:
 
     ```bash
-    git clone https://github.com/sahejadkadivar/Hospital-API
+    git clone https://github.com/kartikayAg/Hospital-Api
     ```
 
 2. Install dependencies:
@@ -103,14 +103,6 @@ The Hospital API is currently hosted on Render.
 
 link for trial is:
 [click here to experience it!](https://hospital-api-qm11.onrender.com)
-
-## Authors
-
-- [sahejadkadivar](https://github.com/sahejadkadivar)
-
-## 🐦 Follow Me:
-
-> [LinkedIn](https://www.linkedin.com/in/sahejad-kadivar-667bb9227/)
 
 
 I hope you like the project. Thanks for reading :)
